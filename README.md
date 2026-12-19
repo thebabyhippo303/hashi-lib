@@ -1,5 +1,5 @@
 <!--
-SPDX-License-Identifier: MIT
+SPDX-License-Identifier: GPL-3.0
 Copyright (c) 2026 The Nimbus Recompilation Project.
 
 -->
@@ -12,8 +12,8 @@ Every component in Hashi was written from scratch from public hardware documenta
 
 ## License & Provenance
 
-- **Public License:** [MIT License](LICENSE) (`MIT`). Anyone redistributing Hashi or building derivative works from it must comply with the MIT License, including preserving the copyright notice and permission notice.
-- **Copyright Holder Notice:** The Nimbus Recompilation Project is the sole copyright owner of Hashi. The project is released publicly under the MIT License.
+- **Public License:** [GNU General Public License, version 3](LICENSE) (`GPL-3.0`). Anyone redistributing Hashi or building derivative works from it must comply with the GPL-3.0, including preserving the copyright notice and providing the corresponding source.
+- **Copyright Holder Notice:** The Nimbus Recompilation Project is the sole copyright owner of Hashi. The project is released publicly under the GPL-3.0.
 
 ## Components
 
