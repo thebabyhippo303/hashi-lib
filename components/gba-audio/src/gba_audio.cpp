@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-only
 // Copyright (c) 2026 The Nimbus Recompilation Project.
 //
 // Native Direct Sound/PWM, based on GBATEK register contracts. PSG and analog

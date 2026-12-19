@@ -1,5 +1,5 @@
 <!--
-SPDX-License-Identifier: MIT
+SPDX-License-Identifier: GPL-3.0-only
 Copyright (c) 2026 The Nimbus Recompilation Project
 
 -->
@@ -12,7 +12,7 @@ Copyright (c) 2026 The Nimbus Recompilation Project.
 
 The Nimbus Recompilation Project is the sole copyright owner of this code.
 
-This tree is released under the MIT License (`MIT`). Anyone redistributing Hashi or building derivative works from it must comply with that license, including preserving the copyright notice and permission notice.
+This tree is released under the GNU General Public License, version 3 (`GPL-3.0-only`, `LICENSE`). Anyone redistributing Hashi or building derivative works from it must comply with that license, including preserving the copyright notice and providing the corresponding source.
 
 ## Origin
 
@@ -34,4 +34,4 @@ Every component in this tree was written from scratch from publicly observable b
 
 ## Independent license scans
 
-Independent license and copyright scans of this tree were run with ScanCode Toolkit 32.5.0 (SPDX license list 3.27) and the REUSE tool 6.3.0. The reports accompany this document in `hashi-scans/public-v1/`, including the ScanCode JSON and summary, the REUSE lint output, and a REUSE SPDX document.
+Independent license and copyright scans of this tree were run with ScanCode Toolkit 32.5.0 (SPDX license list 3.27) and the REUSE tool 6.3.0. The reports accompany this document in `hashi-scans/public-v1/`, including the ScanCode JSON and summary, the REUSE lint output, and a REUSE SPDX document. These scans were run while the tree was MIT-licensed, before the move to GPL-3.0.

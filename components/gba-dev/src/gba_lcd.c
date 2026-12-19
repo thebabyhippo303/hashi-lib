@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-only
 // Copyright (c) 2026 The Nimbus Recompilation Project.
 //
 // GBATEK DISPSTAT:1232clocks/line, HBlankstarts1006, VBlankflaglines160..226.

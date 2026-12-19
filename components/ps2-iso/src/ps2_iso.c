@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-only
 // Copyright (c) 2026 The Nimbus Recompilation Project.
 //
 // Clean-room ECMA-119 ISO9660 reader for PS2 disc images (2048-byte sectors).

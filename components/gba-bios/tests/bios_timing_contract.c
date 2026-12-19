@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-only
 // Copyright (c) 2026 The Nimbus Recompilation Project.
 //
 // The PROVISIONAL BIOS timing model reproduces the reference measurements it was fitted to (tolerances as fitted).

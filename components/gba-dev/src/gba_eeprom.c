@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-only
 // Copyright (c) 2026 The Nimbus Recompilation Project.
 //
 // Native GBA cartridge serial EEPROM. See hashi_gba_eeprom.h for the contract and the PROVISIONAL list.

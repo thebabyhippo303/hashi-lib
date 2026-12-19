@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: MIT
+// SPDX-License-Identifier: GPL-3.0-only
 // Copyright (c) 2026 The Nimbus Recompilation Project.
 //
 // Virtual UMD: ECMA-119 ISO9660 path lookup, sce_lbn0x%x_size0x%X direct sector
